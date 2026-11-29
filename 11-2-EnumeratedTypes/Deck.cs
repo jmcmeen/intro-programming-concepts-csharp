@@ -2,7 +2,7 @@
 {
     public class Deck
     {
-        public Card[]? Cards { get; set; }
+        public Card[] Cards { get; set; }
 
         public Deck() 
         {

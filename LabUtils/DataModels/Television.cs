@@ -6,7 +6,6 @@
 public class Television
 {
     private ushort _channel;
-    private byte _volume;
     private const ushort _MIN_CHANNEL = 2;
     private const ushort _MAX_CHANNEL = 50;
 

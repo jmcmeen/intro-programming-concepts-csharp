@@ -17,6 +17,7 @@
 
             //String/string
             string s = "Hello World"; //despite seeing strings defined like this, they are objects
+            Console.WriteLine(s);
             string myString = new string("Hello World");
             String anotherString = new String("Another"); //string and String are equivalent
             Console.WriteLine(myString);
