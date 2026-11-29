@@ -6,7 +6,9 @@ namespace _14_2_ToxicNAudio;
 
 /// <summary>
 /// Demonstrates using arrays of objects and the NAudio NuGet package
-/// which can generate audio signals
+/// which can generate audio signals.
+/// NAudio plays sound through Windows, so this project targets Windows
+/// (net10.0-windows in the .csproj) and only runs there.
 /// </summary>
 class Program
 {

@@ -6,9 +6,15 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Added
+
+- Lessons for `06-1-AdvancedMethods` (optional parameters, named arguments, `ref`, `out`, `params`) and `10-3-Namespaces` (using directives, fully qualified names, aliases).
+- `14-1-NuGetPackages` now plays its tones; its `Main` was empty.
+
 ### Changed
 
 - `14-1-NuGetPackages` and `14-2-ToxicNAudio` target Windows (`net10.0-windows`), since NAudio playback only works there, and use NAudio 3.3.0 (`WaveOutEvent` is now `WaveOut`).
+- README: a Notes section for platform-specific examples and class diagrams; the Windows-only examples say so in their comments.
 
 ## [0.1.0] - 2026-11-29
 

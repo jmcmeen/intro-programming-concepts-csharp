@@ -25,8 +25,7 @@ Each folder is one small project, numbered in the order the course covers them.
 | 14 | NuGet packages |
 | 15 | Looking ahead |
 
-`LabUtils` holds shared classes the examples use. `06-1-AdvancedMethods` and `10-3-Namespaces`
-are placeholders for examples still to be written.
+`LabUtils` holds shared classes the examples use.
 
 ## Getting started
 
@@ -43,10 +42,13 @@ dotnet run --project 07-1-Loops
 Or open `intro-concepts.sln` in Visual Studio, right-click a project and choose
 **Set as Startup Project**, then run it.
 
-Examples that play tones with `Console.Beep(frequency, duration)` skip the sound on other systems.
-The NAudio examples (`14-1-NuGetPackages`, `14-2-ToxicNAudio`) target Windows and only run there. To open the
-class diagram (`.cd`) files in Visual Studio, install the **Class Designer** component
-(Tools, Get Tools and Features, Individual components).
+## Notes
+
+- Examples that play tones with `Console.Beep(frequency, duration)` skip the sound on systems
+  other than Windows.
+- The NAudio examples (`14-1-NuGetPackages`, `14-2-ToxicNAudio`) target Windows and only run there.
+- To open the class diagram (`.cd`) files in Visual Studio, install the **Class Designer** component
+  (Tools, Get Tools and Features, Individual components).
 
 ## Helpful links
 
