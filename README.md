@@ -15,7 +15,7 @@ course. Many of the examples have comments to guide your thoughts as you learn!
 - Objects
 
 ## Notes:
-All examples have been built and tested with .NET 9 in Visual Studio 2022 Community.
+All examples target .NET 10 and build with the .NET 10 SDK (Visual Studio 2026 or later).
 
 To view class diagram files, you will need the Class Desginer under Get Tools and Features.
 
