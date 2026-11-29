@@ -17,9 +17,9 @@
 
             //String/string
             string s = "Hello World"; //despite seeing strings defined like this, they are objects
-            Console.WriteLine(s);
             string myString = new string("Hello World");
             String anotherString = new String("Another"); //string and String are equivalent
+            Console.WriteLine(s + " and " + anotherString);
             Console.WriteLine(myString);
             Console.WriteLine(myString.ToUpper()); // notice ToUpper return a completely new object referece, does not change the original object reference
             Console.WriteLine(myString);

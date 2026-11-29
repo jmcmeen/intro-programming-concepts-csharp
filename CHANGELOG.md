@@ -9,8 +9,8 @@ All notable changes to this project are documented here. The format is based on
 ### Added
 
 - MIT license.
-- CI builds the solution on every push and pull request.
-- Every merge to `main` is tagged with the next patch version and gets a GitHub release made from this changelog.
+- CI builds the solution on every push to `main` and every pull request.
+- Merges to `main` are released as patch versions, with GitHub release notes taken from this changelog.
 - Dependabot keeps the GitHub Actions and NuGet packages up to date (one grouped PR per ecosystem each week).
 
 ### Changed
