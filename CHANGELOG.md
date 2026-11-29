@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-11-29
+
 ### Added
 
 - Lessons for `06-1-AdvancedMethods` (optional parameters, named arguments, `ref`, `out`, `params`) and `10-3-Namespaces` (using directives, fully qualified names, aliases).
