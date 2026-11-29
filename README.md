@@ -21,7 +21,7 @@ Each folder is one small project, numbered in the order the course covers them.
 | 08, 09 | Arrays, `foreach`, indices and ranges, command-line arguments, random numbers, multidimensional arrays |
 | 10, 11 | Using and defining objects, namespaces, reference types and enumerated types |
 | 12 | Data modelling and arrays of objects |
-| 13 | Exceptions, string efficiency and resizing arrays |
+| 13 | Exceptions, string efficiency, resizing arrays, string methods and formatting output |
 | 14 | NuGet packages |
 | 15 | Looking ahead |
 

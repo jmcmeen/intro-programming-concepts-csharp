@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Added
+
+- `13-6-StringMethods`: string methods (`Substring`, `IndexOf`, `Split`, `Replace` and more), `char` checks, and formatting output with format strings and column widths.
+
 ## [0.1.1] - 2026-11-29
 
 ### Added
