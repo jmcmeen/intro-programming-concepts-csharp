@@ -23,7 +23,7 @@ Each folder is one small project, numbered in the order the course covers them.
 | 12 | Data modelling and arrays of objects |
 | 13 | Exceptions, string efficiency, resizing arrays, string methods and formatting output |
 | 14 | NuGet packages |
-| 15 | Looking ahead |
+| 15 | Looking ahead: `List<T>`, a collection that grows |
 
 `LabUtils` holds shared classes the examples use.
 
