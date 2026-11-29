@@ -1,0 +1,20 @@
+version: 2
+updates:
+  # Every merge to main cuts a release, so updates are grouped into one PR per
+  # ecosystem each week. Major NuGet bumps still get their own PRs.
+  - package-ecosystem: nuget
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      dependencies:
+        patterns: ["*"]
+        update-types: [minor, patch]
+
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]

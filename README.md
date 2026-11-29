@@ -1,32 +1,65 @@
 # Introductory Programming Concepts in C#
 
-Hello World! Here you will find a set of C# projects covering introductory topics in Computer 
-Science and Programming Using C#. These examples were developed for a college/univeristy introductory
-course. Many of the examples have comments to guide your thoughts as you learn! 
+[![CI](https://github.com/jmcmeen/intro-programming-concepts-csharp/actions/workflows/ci.yml/badge.svg)](https://github.com/jmcmeen/intro-programming-concepts-csharp/actions/workflows/ci.yml)
 
-## Topics:
+Hello World! Here you will find a set of C# projects covering introductory topics in computer
+science and programming using C#. These examples were developed for a college/university introductory
+course. Many of the examples have comments to guide your thoughts as you learn!
 
-- Data Types
-- Operators
-- Selection Statements
-- Methods
-- Loops
-- Arrays
-- Objects
+## Topics
 
-## Notes:
-All examples target .NET 10 and build with the .NET 10 SDK (Visual Studio 2026 or later).
+Each folder is one small project, numbered in the order the course covers them.
 
-To view class diagram files, you will need the Class Desginer under Get Tools and Features.
+| Folders | Topic |
+| --- | --- |
+| 01 | Hello World and your first program |
+| 02 | Data types |
+| 03 | Operators, console input and order of operations |
+| 04 | Selection statements |
+| 05, 06 | Methods, static classes and the path of execution |
+| 07 | Loops and input loops |
+| 08, 09 | Arrays, `foreach`, indices and ranges, command-line arguments, random numbers, multidimensional arrays |
+| 10, 11 | Using and defining objects, namespaces, reference types and enumerated types |
+| 12 | Data modelling and arrays of objects |
+| 13 | Exceptions, string efficiency and resizing arrays |
+| 14 | NuGet packages |
+| 15 | Looking ahead |
 
-## Helpful Links
-- [Visual Studio](https://visualstudio.microsoft.com/)
-- [C# Language Documentation](https://learn.microsoft.com/en-us/dotnet/csharp/)
+`LabUtils` holds shared classes the examples use. `06-1-AdvancedMethods` and `10-3-Namespaces`
+are placeholders for examples still to be written.
+
+## Getting started
+
+You need the [.NET 10 SDK](https://dotnet.microsoft.com/download). To work in an IDE, use
+[Visual Studio 2026](https://visualstudio.microsoft.com/) or later (Visual Studio 2022 can't open
+.NET 10 projects), or [VS Code](https://code.visualstudio.com/) with the C# Dev Kit extension.
+
+Run any example from the repository folder:
+
+```
+dotnet run --project 07-1-Loops
+```
+
+Or open `intro-concepts.sln` in Visual Studio, right-click a project and choose
+**Set as Startup Project**, then run it.
+
+Examples that play tones (`Console.Beep(frequency, duration)`) or use NAudio only work on Windows. To open the
+class diagram (`.cd`) files in Visual Studio, install the **Class Designer** component
+(Tools, Get Tools and Features, Individual components).
+
+## Helpful links
+
+- [C# language documentation](https://learn.microsoft.com/en-us/dotnet/csharp/)
 - [Microsoft Learn](https://learn.microsoft.com/)
-- [W3Schools C# Tutorial](https://www.w3schools.com/cs/index.php)
+- [W3Schools C# tutorial](https://www.w3schools.com/cs/index.php)
 
-This repository is constantly evolving, so please check back often or give it a star. If you have any 
-suggestions for additions or modifications, please contact me [here](mailto:johnmcmeen@gmail.com).
+If you have any suggestions for additions or changes, please contact me
+[here](mailto:johnmcmeen@gmail.com).
+
+## Releases
+
+Merges to `main` are released as patch versions. See
+[CHANGELOG.md](CHANGELOG.md) and the [releases](https://github.com/jmcmeen/intro-programming-concepts-csharp/releases).
 
 ## License
 
