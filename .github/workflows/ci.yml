@@ -27,4 +27,4 @@ jobs:
           dotnet-version: 10.0.x
       # Compiler warnings fail the build; NuGet vulnerability advisories (NU1901-NU1904)
       # stay warnings, so a new advisory doesn't block releases on its own.
-      - run: dotnet build intro-concepts.sln -p:EnableWindowsTargeting=true -warnaserror -warnnotaserror:NU1901,NU1902,NU1903,NU1904
+      - run: dotnet build intro-concepts.sln -warnaserror -warnnotaserror:NU1901,NU1902,NU1903,NU1904

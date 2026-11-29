@@ -43,14 +43,14 @@
             Divide(17, 5, out int quotient, out int remainder);
             Console.WriteLine($"17 / 5 is {quotient} remainder {remainder}");
 
-            //You have already seen out with int.TryParse, which returns true or false
-            //and puts the converted number in its out parameter
+            //int.TryParse uses out: it returns true or false, and puts the converted number
+            //in its out parameter. Unlike Convert.ToInt32, it doesn't crash on bad input
             Console.Write("Enter a whole number: ");
             string? input = Console.ReadLine();
 
             if (int.TryParse(input, out int number))
             {
-                Console.WriteLine($"{number} squared is {number * number}\n");
+                Console.WriteLine($"{number} squared is {(long)number * number}\n");
             }
             else
             {

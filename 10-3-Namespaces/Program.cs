@@ -1,5 +1,5 @@
 ﻿using _10_3_Namespaces.Farm;
-using Ocean = _10_3_Namespaces.Ocean;
+using Sea = _10_3_Namespaces.Ocean;
 
 namespace _10_3_Namespaces
 {
@@ -31,15 +31,21 @@ namespace _10_3_Namespaces
             Horse horse = new Horse("Trigger");
             horse.Speak();
 
-            //Ocean is an alias for _10_3_Namespaces.Ocean (see the top of this file)
-            Ocean.Horse seahorse = new Ocean.Horse("Coral");
+            //Sea is an alias for _10_3_Namespaces.Ocean (see the top of this file).
+            //An alias gives a namespace (or a class) a shorter or clearer name
+            Sea.Horse seahorse = new Sea.Horse("Coral");
             seahorse.Speak();
+
+            //Farm and Ocean are inside our own _10_3_Namespaces namespace, so code in here
+            //can also reach them by their short names, with no using at all
+            Ocean.Horse shelly = new Ocean.Horse("Shelly");
+            shelly.Speak();
 
             //You can always use the fully qualified name instead of a using directive or alias
             _10_3_Namespaces.Ocean.Horse anotherSeahorse = new _10_3_Namespaces.Ocean.Horse("Pearl");
             anotherSeahorse.Speak();
 
-            //Every class knows its full name, namespace included
+            //Every object knows its class's full name, namespace included
             Console.WriteLine();
             Console.WriteLine(horse.GetType().FullName);
             Console.WriteLine(seahorse.GetType().FullName);

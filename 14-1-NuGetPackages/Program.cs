@@ -69,7 +69,9 @@ namespace _14_1_NuGetPackages
 
             ISampleProvider sampleProvider = sg.Take(TimeSpan.FromSeconds(1));
 
-            //WaveOut sends audio to the sound card. Without a using block, we call Dispose ourselves
+            //WaveOut sends audio to the sound card. Without a using block, we call Dispose ourselves.
+            //If Init or Play threw an exception first, Dispose would never be called: that is
+            //why the using block in Play is the better way
             WaveOut wo = new WaveOut();
             wo.Init(sampleProvider);
             wo.Play();
