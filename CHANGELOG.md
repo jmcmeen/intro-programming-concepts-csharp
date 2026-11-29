@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-11-29
+
 ### Added
 
 - `15-1-LookingAhead` is now a `List<T>` lesson: why lists beat arrays when the size is unknown, adding, inserting, removing, searching and sorting, and reading an unknown number of names.
