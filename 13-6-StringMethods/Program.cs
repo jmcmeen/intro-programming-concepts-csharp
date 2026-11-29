@@ -23,7 +23,7 @@
 
             /*------------------length and indexing-------------------*/
             Console.WriteLine($"Length: {sentence.Length}");
-            Console.WriteLine($"first char: {sentence[0]}, last char: {sentence[sentence.Length - 1]}\n");
+            Console.WriteLine($"First char: {sentence[0]}, last char: {sentence[sentence.Length - 1]}\n");
 
             /*------------------changing case-------------------*/
             Console.WriteLine(sentence.ToUpper());
@@ -35,7 +35,7 @@
             Console.WriteLine($"StartsWith(\"The\"): {sentence.StartsWith("The")}");
             Console.WriteLine($"EndsWith(\".\"): {sentence.EndsWith(".")}");
 
-            //IndexOf returns the index where the text starts, or -1 if it isn't there
+            //IndexOf returns the index of the first place the text starts, or -1 if it isn't there
             Console.WriteLine($"IndexOf(\"fox\"): {sentence.IndexOf("fox")}");
             Console.WriteLine($"IndexOf(\"cat\"): {sentence.IndexOf("cat")}");
             Console.WriteLine($"LastIndexOf('o'): {sentence.LastIndexOf('o')}\n");
@@ -70,6 +70,8 @@
             string a = "hello";
             string b = "HELLO";
             Console.WriteLine($"a == b: {a == b}");
+            //Ordinal compares the raw character codes and ignores language rules: the right
+            //choice for passwords, file names and keys. OrdinalIgnoreCase does the same, ignoring case
             Console.WriteLine($"a.Equals(b, StringComparison.OrdinalIgnoreCase): {a.Equals(b, StringComparison.OrdinalIgnoreCase)}");
 
             //string.IsNullOrWhiteSpace is the safe way to check user input for "nothing typed"
@@ -77,16 +79,31 @@
 
             /*------------------chars-------------------*/
             //A string is a sequence of chars, so we can loop over it.
-            //The char class has methods to ask what kind of character each one is
-            string password = "Secret42!";
-            int letters = 0, digits = 0, uppers = 0, others = 0;
+            //The char type has static methods to ask what kind of character each one is
+            string password = "Secret42!?";
+            int letters = 0;
+            int digits = 0;
+            int uppers = 0;
+            int others = 0;
 
             foreach (char c in password)
             {
-                if (char.IsLetter(c)) letters++;
-                if (char.IsDigit(c)) digits++;
-                if (char.IsUpper(c)) uppers++;
-                if (!char.IsLetterOrDigit(c)) others++;
+                if (char.IsLetter(c))
+                {
+                    letters++;
+                }
+                if (char.IsDigit(c))
+                {
+                    digits++;
+                }
+                if (char.IsUpper(c))
+                {
+                    uppers++;
+                }
+                if (!char.IsLetterOrDigit(c))
+                {
+                    others++;
+                }
             }
 
             Console.WriteLine($"\"{password}\" has {letters} letters ({uppers} uppercase), {digits} digits and {others} other characters");
@@ -99,15 +116,18 @@
             double ratio = 0.4567;
             int count = 42;
 
-            //A format string goes after a colon inside the braces
+            //A format string goes after a colon inside the braces.
+            //N2, F2, C and P1 follow your computer's region settings, so you may see a different
+            //currency symbol, a decimal comma or different spacing. That is expected
             Console.WriteLine($"F2 (two decimal places): {price:F2}");
-            Console.WriteLine($"N2 (thousands separator): {price:N2}");
+            Console.WriteLine($"N2 (thousands separator, two decimals): {price:N2}");
             Console.WriteLine($"C (currency): {price:C}");
             Console.WriteLine($"P1 (percent): {ratio:P1}");
             Console.WriteLine($"D5 (pad with zeros): {count:D5}");
 
             //A number after a comma sets the width: positive pads on the left (right-aligned),
-            //negative pads on the right (left-aligned). Handy for tables
+            //negative pads on the right (left-aligned). Handy for tables. A value longer than the
+            //width is never cut off; it just pushes the rest of the line over
             Console.WriteLine();
             Console.WriteLine($"{"Item",-10}{"Price",10}");
             Console.WriteLine($"{"Apple",-10}{0.5,10:C}");
