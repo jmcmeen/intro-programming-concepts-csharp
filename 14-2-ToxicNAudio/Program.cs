@@ -56,7 +56,7 @@ class Program
             sampleProviders[i] = signalGenerator.Take(TimeSpan.FromMilliseconds(notes[i].Duration));
         }
 
-        WaveOutEvent wo = new WaveOutEvent();
+        WaveOut wo = new WaveOut();
 
         for (int i = 0; i < sampleProviders.Length; i++)
         {

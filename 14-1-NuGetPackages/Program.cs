@@ -19,7 +19,7 @@ namespace _14_1_NuGetPackages
                 Type = SignalGeneratorType.Sin
             }
             .Take(TimeSpan.FromSeconds(1));
-            using (var wo = new WaveOutEvent())
+            using (var wo = new WaveOut())
             {
                 wo.Init(sine20Seconds);
                 wo.Play();
@@ -41,7 +41,7 @@ namespace _14_1_NuGetPackages
 
             ISampleProvider sampleProvider = sg.Take(TimeSpan.FromSeconds(1));
 
-            WaveOutEvent wo = new WaveOutEvent();
+            WaveOut wo = new WaveOut();
             wo.Init(sampleProvider);
             wo.Play();
             while (wo.PlaybackState == PlaybackState.Playing)

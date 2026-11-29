@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Changed
+
+- `14-1-NuGetPackages` and `14-2-ToxicNAudio` target Windows (`net10.0-windows`), since NAudio playback only works there, and use NAudio 3.3.0 (`WaveOutEvent` is now `WaveOut`).
+
 ## [0.1.0] - 2026-11-29
 
 ### Added

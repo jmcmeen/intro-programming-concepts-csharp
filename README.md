@@ -43,7 +43,8 @@ dotnet run --project 07-1-Loops
 Or open `intro-concepts.sln` in Visual Studio, right-click a project and choose
 **Set as Startup Project**, then run it.
 
-Examples that play tones (`Console.Beep(frequency, duration)`) or use NAudio only work on Windows. To open the
+Examples that play tones with `Console.Beep(frequency, duration)` skip the sound on other systems.
+The NAudio examples (`14-1-NuGetPackages`, `14-2-ToxicNAudio`) target Windows and only run there. To open the
 class diagram (`.cd`) files in Visual Studio, install the **Class Designer** component
 (Tools, Get Tools and Features, Individual components).
 
