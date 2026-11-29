@@ -26,4 +26,8 @@ To view class diagram files, you will need the Class Desginer under Get Tools an
 - [W3Schools C# Tutorial](https://www.w3schools.com/cs/index.php)
 
 This repository is constantly evolving, so please check back often or give it a star. If you have any 
-suggestions for additions or modifications, please contact me [here](johnmcmeen@gmail.com).
+suggestions for additions or modifications, please contact me [here](mailto:johnmcmeen@gmail.com).
+
+## License
+
+[MIT](LICENSE). Use these examples however you like, in class or anywhere else.
