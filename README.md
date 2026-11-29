@@ -25,7 +25,8 @@ Each folder is one small project, numbered in the order the course covers them.
 | 14 | NuGet packages |
 | 15 | Looking ahead |
 
-`LabUtils` holds shared classes the examples use.
+`LabUtils` holds shared classes the examples use. `06-1-AdvancedMethods` and `10-3-Namespaces`
+are placeholders for examples still to be written.
 
 ## Getting started
 
